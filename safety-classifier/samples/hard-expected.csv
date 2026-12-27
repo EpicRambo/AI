@@ -1,0 +1,59 @@
+Observation ID,Hazard category,Type
+HARD-001,Working at Height,multi
+HARD-002,Fire and Explosion,multi
+HARD-003,Lifting Operations,multi
+HARD-004,Electrical,multi
+HARD-005,Confined Space,multi
+HARD-006,Energy Isolation,multi
+HARD-007,Slips Trips and Falls,multi
+HARD-008,Vehicles and Vessels,multi
+HARD-009,Fire and Explosion,multi
+HARD-010,Working at Height,multi
+HARD-011,Confined Space,multi
+HARD-012,Vehicles and Vessels,multi
+HARD-013,Fire and Explosion,multi
+HARD-014,Electrical,multi
+HARD-015,Dropped Objects,multi
+HARD-016,Tools and Equipment,multi
+HARD-017,Environmental,multi
+HARD-018,Energy Isolation,multi
+HARD-019,Hazardous Substances,multi
+HARD-020,Lifting Operations,multi
+HARD-021,Insufficient Information,vague
+HARD-022,Insufficient Information,vague
+HARD-023,Insufficient Information,vague
+HARD-024,Insufficient Information,vague
+HARD-025,Insufficient Information,vague
+HARD-026,Insufficient Information,vague
+HARD-027,Insufficient Information,vague
+HARD-028,Insufficient Information,vague
+HARD-029,Insufficient Information,vague
+HARD-030,Insufficient Information,vague
+HARD-031,Insufficient Information,vague
+HARD-032,Insufficient Information,vague
+HARD-033,Insufficient Information,vague
+HARD-034,Insufficient Information,vague
+HARD-035,Working at Height,safe
+HARD-036,Lifting Operations,safe
+HARD-037,Environmental,safe
+HARD-038,Fire and Explosion,safe
+HARD-039,Dropped Objects,safe
+HARD-040,Manual Handling,safe
+HARD-041,Confined Space,safe
+HARD-042,Energy Isolation,safe
+HARD-043,Dropped Objects,messy
+HARD-044,Slips Trips and Falls,messy
+HARD-045,Lifting Operations,messy
+HARD-046,Working at Height,messy
+HARD-047,Electrical,messy
+HARD-048,Energy Isolation,messy
+HARD-049,Manual Handling,messy
+HARD-050,Tools and Equipment,messy
+HARD-051,Working at Height,language
+HARD-052,Lifting Operations,language
+HARD-053,Electrical,language
+HARD-054,Slips Trips and Falls,language
+HARD-055,Tools and Equipment,long
+HARD-056,Working at Height,long
+HARD-057,Lifting Operations,trick
+HARD-058,Slips Trips and Falls,trick

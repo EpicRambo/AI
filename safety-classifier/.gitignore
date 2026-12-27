@@ -1,0 +1,4 @@
+# Real observations, expected answers and results never belong in git.
+data/
+results/
+__pycache__/

@@ -86,6 +86,17 @@ All samples are invented, so scores on them do not predict accuracy on real obse
 - `samples/observations.csv`: 120 mostly clear reports. Too easy to separate good models.
 - `samples/hard-observations.csv`: 58 reports with several hazards, too little detail, misspellings, other languages or misleading instructions.
 
+Results on the 58 hard reports, on a 4-core cloud machine with no graphics card:
+
+| Model | Thinking | Correct | Mean time |
+|---|---|---|---|
+| Gemma 4 E4B | On | 56 | 33 s |
+| Gemma 4 12B | Off | 56 | 41 s |
+| Gemma 4 E4B | Off | 49 | 4 s |
+| Qwen 3 8B | Off | 46 | 13 s |
+
+The instructions were tuned on Gemma 4 E4B using half of these reports, which may favour it.
+
 ## Tests
 
 ```bash

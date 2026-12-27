@@ -25,7 +25,7 @@ from pathlib import Path
 from classify import ERROR, HERE, INSUFFICIENT, ClassifierError, LocalModel, load_observations, read_csv
 from evaluate import compare, interval, load_expected
 
-DEFAULT_CONFIGS = ["gemma4:e4b-it-qat", "qwen3:8b", "qwen3:8b+think", "gemma4:12b-it-qat"]
+DEFAULT_CONFIGS = ["gemma4:e4b-it-qat", "gemma4:e4b-it-qat+think", "gemma4:12b-it-qat", "qwen3:8b", "qwen3:8b+think"]
 
 
 def log(message):
